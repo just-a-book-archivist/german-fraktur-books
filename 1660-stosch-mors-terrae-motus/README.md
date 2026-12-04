@@ -32,7 +32,16 @@ Titelblatt (S. 1), Verse (S. 2), Widmung (S. 3) und die Randnotiz auf S. 27 sind
 Texterkennung am Bild abgeschrieben und ebenso geprüft. Einband, Exlibris und Vorsatzblätter
 sind nicht transkribiert.
 
-Gesetzte Ausgaben (PDF) gibt es noch nicht.
+## Gesetzte Ausgaben
+
+Lesefassung und diplomatische Fassung als PDF (PDF/A-2b, Antiqua) und als reiner Text, im
+Release
+[`stosch-1-lesung`](https://github.com/just-a-book-archivist/german-fraktur-books/releases/tag/stosch-1-lesung)
+und im Internet Archive: <https://archive.org/details/stosch-1660-mors-terrae-motus-edition>.
+Eine Fassung in Fraktur gibt es noch nicht.
+
+Das Repository mit dem Stand dieses Releases ist bei Zenodo archiviert, zitierbar als
+[doi:10.5281/zenodo.24842314](https://doi.org/10.5281/zenodo.24842314).
 
 ## Dateien
 
