@@ -13,8 +13,12 @@ vergleicht Tod und Erdbeben.
 | Titelblatt | `MORS, TERRÆ MOTUS. / Vorgleich/ Des Todes/ und Erdbebens: / Bey des Weyland Hoch-Edelgebornen/ Geſtrengen/ Hochbenambten Herrn Balthaſar Friedrich von Stoſches/ und Groſſen-Tſchirnaw/ … Schmertzhafften FUNERATION Den 13. Decembr. Anno 1660. … Parentations-weiſe tractiret, Von W. A. V. S.` |
 | Verfasser | `W. A. V. S.` auf dem Titelblatt; die lateinischen und deutschen Verse auf S. 2 sind `Wolff Alexander von Stoſch` unterzeichnet. |
 | Druck | `Gedruckt zur Steinaw an der Oder/ bey Wiegand Funcken.` [1660]. Quart, 27 Druckseiten ohne Seitenzahlen; Bogensignaturen und Kustoden. |
+| VD17 | 14:018570T ([14] Bl., 4°); Verfasser Wolf Alexander von Stosch (1630–1682). |
 | Sprache | Deutsch des 17. Jahrhunderts in Fraktur; lateinische Wörter und Stellen in Antiqua. |
 | Vorlage | Biblioteka Jagiellońska, Krakau (Jagiellonian Digital Library 767254), Teil eines Sammelbandes. Digitalisat im Internet Archive: <https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044733> |
+| Weiteres Exemplar | SLUB Dresden, Hist.Germ.biogr.408.w,misc.3, digitalisiert: <http://digital.slub-dresden.de/id332983919> (nicht für diese Transkription benutzt). |
+| Der Verstorbene | Balthasar Friedrich von Stosch, geboren 23. Januar 1626 in Groß-Tschirna, gestorben 6. Mai 1660; begraben am 13. Dezember 1660. GND [121492796](https://d-nb.info/gnd/121492796) ([Deutsche Biographie](https://www.deutsche-biographie.de/pnd121492796.html)). |
+| Zum selben Begräbnis | Johann Gottfried Holfeld, *Todes- und Lebens-Gedächtnüß der Gerechten*, die Leichpredigt vom 13. Dezember 1660, mit Lebenslauf (Steinau 1660, VD17 14:018560M). Digitalisat der SLUB Dresden: <http://digital.slub-dresden.de/id332983714> |
 
 ## Stand
 
