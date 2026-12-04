@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Wenn Sie diese Transkriptionen verwenden, zitieren Sie sie bitte so. / If you use these transcriptions, please cite them as below."
+type: dataset
+title: "Deutsche Bücher in Fraktur: diplomatische Transkriptionen"
+abstract: >-
+  Diplomatic transcriptions of German books printed in Fraktur, re-OCRed from
+  the scans and checked by hand against them, line by line: [Wolf Alexander von
+  Stosch], Mors, Terrae Motus (Steinau an der Oder 1660), a funeral oration in
+  seventeenth-century German with Latin passages.
+authors:
+  - name: "just-a-book-archivist"
+repository-code: "https://github.com/just-a-book-archivist/german-fraktur-books"
+license: CC-BY-SA-4.0
+keywords:
+  - German
+  - Early New High German
+  - Frühneuhochdeutsch
+  - Leichenpredigt
+  - funeral sermon
+  - Fraktur
+  - diplomatic transcription
